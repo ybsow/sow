@@ -15,9 +15,9 @@
     <!-- 頁面標題 -->
     <title>HTML模板</title>
     <!-- 安卓桌面捷徑icon，標明PNG+尺寸 -->
-    <link rel="icon" type="image/png" sizes="192x192" href="html.icon.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="icon.png">
     <!-- iOS加入主畫面專用圖示 -->
-    <link rel="apple-touch-icon" href="html.icon.png">
+    <link rel="apple-touch-icon" href="icon.png">
 
     <style>
         /* ----- 全域重置 ----- */
@@ -33,6 +33,8 @@
             height: 100dvh;
             min-height: 100dvh;
             overflow: hidden;
+            overscroll-behavior: none;
+            touch-action: manipulation;
             /* 禁止頁面選取文字，更像App */
             user-select: none;
             -webkit-user-select: none;
